@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHINE</title>
+    <link rel="stylesheet" href="course.css">
+</head>
+   
+    <body>
+        <header>
+            <a href="homePage.html"><img src="logo.png" alt="logo"></a>
+
+
+            <ul class="nav-list" id="nav-list">
+                <li><a href="homePage.html">首頁</a></li>
+                <li><a href="homePage.html#course_intro">課程介紹</a></li>
+                <li><a href="homePage.html#reserve_section">課程預約</a></li>
+            </ul>
+        </header>
+
+        <main>
+            
+            <div class="course_intro">
+                
+                <!-- <div class="tab-texts">
+                <span class="tab-text active" onclick="showTab('entrepreneur', this)">創業班</span>
+                |
+                <span class="tab-text" onclick="showTab('experience', this)">體驗班</span>
+                </div> -->
+
+                <h1>頌缽與七脈輪</h1>
+                
+
+                <div class="tab-content" id="entrepreneur">
+                    <img src="c4.jpg" alt="pic">
+                    <h2>課程內容</h2>
+                    <ul>
+                        <li>認識缽及缽的運用</li>
+                        <li>認識七大脈輪</li>
+                        <li>關於聲音療法</li>
+                        <li>磨缽與敲缽的方式</li>
+                        <li>如何為自己與他人使用頌缽淨化及療癒</li>
+                        <li>頌缽需自備</li>
+                    </ul>
+
+                    <h2>課程適合對象</h2>
+                    <ul>
+                        <li>適合無經驗、喜愛瑜珈和靜心、學習身心平衡、聆聽認識自我內在者。</li>
+                    </ul>
+
+                    <h2>課程費用</h2>
+                    <ul>
+                        <p>NT$9,800</p>
+                    </ul>
+                </div>
+
+                <!-- <div id="experience" class="tab-content" style="display: none;">
+                    <img src="p1.jpg" alt="pic">
+                    <h2>課程內容</h2>
+                    <ul>
+                        <li>生命靈數基本概念介紹</li>
+                        <li>體驗手鍊設計一款</li>
+                        <li>提供所有工具與材料</li>
+                    </ul>
+                    <h2>課程費用</h2>
+                    <p>NT$1,200</p>
+                </div> -->
+
+                <button class="reserve_btn" onclick="reserve();">我要預約 →</button>
+
+
+            </div>
+  
+        </main>
+
+        <footer>
+            <div class="social-icons">
+                <a href="https://line.me/R/ti/p/@865eqoeg" target="_blank">
+                    <img src="line.png" alt="Line">
+                </a>
+                <a href="https://www.instagram.com/hanyingyu0801/#" target="_blank">
+                  <img src="ig.png" alt="Instagram">
+                </a>
+                <a href="https://www.facebook.com/HanyingCrystery" target="_blank">
+                  <img src="fb.png" alt="Facebook">
+                </a>
+                <a href="https://maps.app.goo.gl/i6UofuwRZ7inwr8A6" target="_blank">
+                    <img src="map.png" alt="googleMap">
+                </a>
+            </div>
+
+            <div class="footer-text">
+              <p>&copy; SHINE New Life 台中 2024–<span id="year"></span> All Rights Reserved.</p>
+              <p><a href="https://maps.app.goo.gl/i6UofuwRZ7inwr8A6">地址：台中市北區美德街280號 |</a><a href="tel:0982241014"> 電話：0982-241-014</a></p>
+            </div>
+        </footer>
+
+        <script>
+
+            function showTab(tabId, element) {
+                // 隱藏所有內容
+                document.querySelectorAll('.tab-content').forEach(div => div.style.display = 'none');
+
+                // 顯示指定內容
+                document.getElementById(tabId).style.display = 'block';
+
+                // 取消所有文字的 active
+                document.querySelectorAll('.tab-text').forEach(span => span.classList.remove('active'));
+
+                // 設定目前文字 active
+                element.classList.add('active');
+            }
+
+
+            document.getElementById('year').textContent = new Date().getFullYear();
+        
+            function reserve(){
+                window.location.href = "https://line.me/R/ti/p/@865eqoeg";
+            }
+
+        </script>
+    </body>
+</html>

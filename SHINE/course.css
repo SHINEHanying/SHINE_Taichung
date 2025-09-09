@@ -1,0 +1,296 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Header */
+header {
+    background-color: #e6dedc;
+    border-bottom: solid 1px #e4dcdb;
+    width: 100%;
+    height: 80px;
+    opacity: 0.9;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+header img {
+    margin: 10px 0 10px 50px;
+    cursor: pointer;
+    transition: transform 0.5s;
+}
+
+header img:hover {
+    transform: scale(1.05)  translateY(-2px);
+}
+
+header a {
+    text-decoration: none;
+    color: #262220;
+}
+
+header a:hover {
+    color: #917b76;
+    text-decoration: underline;
+}
+
+header ul {
+    position: absolute;
+    right: 50px; /* 調整距離 logo */
+    top: 0;
+    line-height: 80px;
+}
+
+header li {
+    display: inline-block;
+    margin: 0 20px; /* 間距 */
+    font-weight: bold;
+    font-size: 17px;
+}
+
+body{
+    background-color: #f7f7f7;
+}
+
+.reserve_btn{
+    background-color: #e6dedc;          /* 柔和淡粉膚色 */
+    color: #5a4a45;                      /* 溫柔咖啡灰字體 */
+    padding: 12px 24px;
+    border: 1px solid #d2b7af;           /* 更淺一點的邊框 */
+    /* border-radius: 999px; */
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s ease;
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+.reserve_btn:hover {
+    background-color: #d2b7af;          /* hover 時稍微加深 */
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+}
+
+.course_intro {
+    max-width: 900px;
+    margin: 120px auto 60px; 
+    padding: 0 20px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    padding: 40px;
+}
+
+.course_intro h1 {
+    font-size: 2em;
+    color:  #5c4f51;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.course_intro img {
+    /* width: 320px;
+    height: 330px; */
+    width: 40%;
+    height: 40%;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 20px auto;       
+    display: block;          
+}
+
+.course_intro h2 {
+    font-size: 1.5em;
+    margin-top: 30px;
+    color: #9e6a74 ;
+    border: solid 2px #d2b7af;
+    padding: 6px 12px;
+    background-color: transparent;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.course_intro p, .course_intro ul {
+    font-size: 1.1em;
+    color: #3f3f3f;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    margin-top: 15px;
+}
+
+.course_intro ul {
+    padding-left: 20px;
+    list-style-type: disc;
+}
+
+.course_intro .reserve_btn {
+    display: block;
+    margin: 30px auto 0;
+}
+
+footer {
+    background-color: #d2b7af;
+    color: #5a4a45;
+    padding: 20px 10px;
+    text-align: center;
+    font-size: 14px;
+}
+
+footer a {
+    text-decoration: none;
+    color: #5a4a45;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.social-icons {
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: center; /* 水平置中 */
+    gap: 15px;
+}
+
+.social-icons a img {
+    opacity: 0.7;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.social-icons a img:hover {
+    transform: scale(1.15);
+    opacity: 1.0;
+}
+
+.footer-text p {
+    margin: 5px 0;
+    line-height: 1.6;
+}
+
+
+.tab-texts {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 18px;
+}
+
+.tab-text {
+  cursor: pointer;
+  color: #555;
+  font-weight: bold;
+  padding: 5px 10px;
+  transition: color 0.3s;
+}
+
+.tab-text.active {
+  color: #9e6a74; /* 選中顏色 */
+  border-bottom: 2px solid #9e6a74; /* 下劃線效果 */
+}
+
+/* Aside / Sidebar */
+.sidebar {
+    position: fixed;
+    top: 120px; /* header 下方 */
+    left: 20px;
+    width: 200px;
+    background-color: #fdf6f5;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.sidebar h3 {
+    font-size: 1.3em;
+    color: #9e6a74;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.sidebar ul li {
+    margin-bottom: 12px;
+}
+
+.sidebar ul li a {
+    text-decoration: none;
+    color: #5a4a45;
+    font-weight: 500;
+    display: block;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.sidebar ul li a:hover {
+    background-color: #e6dedc;
+    color: #917b76;
+    transform: translateX(4px);
+}
+
+
+@media (max-width: 768px) {    
+    
+    header ul {
+        right: 20px;
+        line-height: 60px;
+    }
+
+    header li {
+        font-size: 16px;
+        margin: 0 10px;
+    }
+
+    header {
+        height: 60px;
+    }
+
+    header img {
+        height: 45px;
+        margin: 10px 0 5px 10px;
+    }
+
+    .sidebar {
+        position: static;
+        width: 100%;
+        /* margin: 20px 0; */
+        margin-top: 70px;
+        box-shadow: none;
+        padding: 15px;
+    }
+
+    .sidebar ul li a {
+        text-align: center;
+    }
+
+    .course_intro {
+        max-width: 400px;
+        margin-top: 70px;
+    }
+
+    .course_intro h1 {
+        font-size: 1.5em;
+    }
+
+    
+
+    .course_intro h2 {
+        font-size: 1.25em;
+    }
+
+    .course_intro p, .course_intro ul {
+        font-size: 1em;
+    }
+}

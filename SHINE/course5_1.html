@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHINE</title>
+    <link rel="stylesheet" href="course.css">
+</head>
+   
+    <body>
+        <header>
+            <a href="homePage.html"><img src="logo.png" alt="logo"></a>
+
+
+            <ul class="nav-list" id="nav-list">
+                <li><a href="homePage.html">首頁</a></li>
+                <li><a href="homePage.html#course_intro">課程介紹</a></li>
+                <li><a href="homePage.html#reserve_section">課程預約</a></li>
+            </ul>
+        </header>
+
+        <aside class="sidebar">
+            <h3>課程列表</h3>
+            <ul>
+                <li><a href="course5_1.html">玫瑰女神靈氣</a></li>
+                <li><a href="course5_2.html">鬱金香熱情靈氣</a></li>
+                <li><a href="course5_3.html">上古鳳凰靈氣一階</a></li>
+                <li><a href="course5_4.html">上古鳳凰靈氣二階</a></li>
+                <li><a href="course5_5.html">上古鳳凰靈氣三階</a></li>
+                <li><a href="course5_6.html">金錢靈氣Money Reiki</a></li>
+            </ul>
+        </aside>
+
+
+        <main>
+            
+            <div class="course_intro">
+                
+                <h1>玫瑰女神靈氣</h1>
+                
+                <img src="c5_1.jpg" alt="pic">
+
+                <div class="tab-content" id="entrepreneur">
+                    <h2>課程大綱</h2>
+                    <p>
+                        透過玫瑰女神靈氣導師的親密帶領<br>
+                        以身體和情緒為療癒重點<br>
+                        剖析身體的每一個部位對應的情緒密碼<br>
+                        把自己愛回來<br><br>
+                        透過儀式感的祭壇設置<br>
+                        放大能量並釋放<br>
+                        找回屬於你的力量<br><br>
+                        <strong>帶您探索三位古老女神並連結</strong>
+                    </p>
+                    <ul>
+                        <li>靈魂之星</li>
+                        <li>心輪</li>
+                        <li>大地之母星</li>
+                    </ul>
+                    <p><strong>啟動屬醒內在女神的力量</strong></p>
+
+                    <h2>課程時間</h2>
+                    <ul>
+                        <li>一日班</li>
+                    </ul>
+
+                    <h2>課程費用</h2>
+                    <ul>
+                        <p>NT$23,888 （包含祭壇用品）</p>
+                    </ul>
+                </div>
+
+                <button class="reserve_btn" onclick="reserve();">我要預約 →</button>
+
+
+            </div>
+  
+        </main>
+
+        <footer>
+            <div class="social-icons">
+                <a href="https://line.me/R/ti/p/@865eqoeg" target="_blank">
+                    <img src="line.png" alt="Line">
+                </a>
+                <a href="https://www.instagram.com/hanyingyu0801/#" target="_blank">
+                  <img src="ig.png" alt="Instagram">
+                </a>
+                <a href="https://www.facebook.com/HanyingCrystery" target="_blank">
+                  <img src="fb.png" alt="Facebook">
+                </a>
+                <a href="https://maps.app.goo.gl/i6UofuwRZ7inwr8A6" target="_blank">
+                    <img src="map.png" alt="googleMap">
+                </a>
+            </div>
+
+            <div class="footer-text">
+              <p>&copy; SHINE New Life 台中 2024–<span id="year"></span> All Rights Reserved.</p>
+              <p><a href="https://maps.app.goo.gl/i6UofuwRZ7inwr8A6">地址：台中市北區美德街280號 |</a><a href="tel:0982241014"> 電話：0982-241-014</a></p>
+            </div>
+        </footer>
+
+        <script>
+            document.getElementById('year').textContent = new Date().getFullYear();
+        
+            function reserve(){
+                window.location.href = "https://line.me/R/ti/p/@865eqoeg";
+            }
+
+        </script>
+    </body>
+</html>

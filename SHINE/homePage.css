@@ -1,0 +1,365 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Header */
+header {
+    background-color: #e6dedc;
+    border-bottom: solid 1px #e4dcdb;
+    width: 100%;
+    height: 80px;
+    opacity: 0.9;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+header img {
+    margin: 10px 0 10px 50px;
+    cursor: pointer;
+    transition: transform 0.5s;
+}
+
+header img:hover {
+    transform: scale(1.05)  translateY(-2px);
+}
+
+header a {
+    text-decoration: none;
+    color: #262220;
+}
+
+header a:hover {
+    color: #917b76;
+    text-decoration: underline;
+}
+
+header ul {
+    position: absolute;
+    right: 50px; /* 調整距離 logo */
+    top: 0;
+    line-height: 80px;
+}
+
+header li {
+    display: inline-block;
+    margin: 0 20px; /* 間距 */
+    font-weight: bold;
+    font-size: 17px;
+}
+
+/* Body */
+body {
+    background-color: #fff;
+}
+
+/* Intro */
+.intro {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image: url(intro.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.intro h2 {
+    margin-top: 100px;
+    font-size: 40px;
+    color: #444;
+}
+
+.intro p {
+    font-size: 18px;
+    margin: 25px 0;
+    color: #444;
+}
+
+/* About */
+.about {
+    display: flex;
+    color: #333;
+    background-color: #f7f7f7;
+}
+
+.aboutus {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.aboutus p:hover {
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+
+.aboutus p, .reserve_box p, .brand_box p {
+    color: #666;
+    text-align: center;
+    line-height: 2em;
+    font-size: 18px;
+}
+
+.aboutus h1, .reserve_box h1 {
+    color: #9e6a74;
+    margin-bottom: 40px;
+    font-size: 30px;
+    border-bottom: solid #ddd 1px;
+    padding: 10px;
+}
+
+/* Class Intro */
+.classIntro {
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.classIntro h1, .brand_box h1 {
+    font-size: 30px;
+    color: #5c4f51;
+    border-bottom: solid 1px #ddd;
+    padding: 10px;
+}
+
+.classIntro-carousel {
+    text-align: center;
+    margin: 2rem 0;
+    background-color: #fff;
+}
+
+/* Brand & Reserve */
+.brand, .reserve {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.reserve{
+    background-color: #f7f7f7;
+}
+
+.reserve_box, .brand_box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.reserve_btn {
+    background-color: #e6dedc;
+    color: #5a4a45;
+    padding: 12px 24px;
+    border: 1px solid #d2b7af;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s ease;
+    margin: 20px 0 25px;
+}
+
+.reserve_btn:hover {
+    background-color: #d2b7af;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+}
+
+
+/* 課程介紹區塊 - 方形照片 */
+.course-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.course-card {
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.course-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.course-card img:hover {
+    transform: scale(1.05);
+}
+
+.course-info {
+    padding: 15px;
+    text-align: center;
+}
+
+.course-info h3 {
+    font-size: 20px;
+    color: #5c4f51;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+.course-info p {
+    font-size: 16px;
+    color: #666;
+    margin: 5px 0;
+}
+
+footer {
+    background-color: #d2b7af;
+    color: #5a4a45;
+    padding: 20px 10px;
+    text-align: center;
+    font-size: 14px;
+}
+
+footer a {
+    text-decoration: none;
+    color: #5a4a45;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.social-icons {
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: center; /* 水平置中 */
+    gap: 15px;
+}
+
+.social-icons a img {
+    opacity: 0.7;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.social-icons a img:hover {
+    transform: scale(1.15);
+    opacity: 1.0;
+}
+
+.footer-text p {
+    margin: 5px 0;
+    line-height: 1.6;
+}
+
+
+
+/* 響應式課程區 */
+/* @media (min-width: 768px) {
+    .course-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+} */
+
+@media (min-width: 1024px) {
+    .course-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 50px;
+    }
+}
+
+
+/* 手機版 */
+@media (max-width: 768px) {
+    .course-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    header ul {
+        right: 20px;
+        line-height: 60px;
+    }
+
+    header li {
+        font-size: 16px;
+        margin: 0 10px;
+    }
+
+    header {
+        height: 60px;
+    }
+
+    header img {
+        height: 45px;
+        margin: 10px 0 5px 10px;
+    }
+
+    .intro {
+        height: 35vh;
+    }
+
+    .intro h2 {
+        font-size: 25px;
+        margin-top: 80px;
+    }
+
+    .intro p {
+        font-size: 16px;
+    }
+
+    .about {
+        display: block;
+    }
+
+    .aboutus {
+        width: auto;
+    }
+
+    .aboutus p, .reserve_box p, .brand_box p {
+        margin-bottom: 15px;
+        font-size: 16px;
+    }
+
+    .aboutus h1, .reserve_box h1, .brand_box h1 {
+        font-size: 22px;
+        margin-top: 10px;
+        margin-bottom: 20px;
+    }
+
+    .maps {
+        width: 100%;
+        height: 200px;
+    }
+
+    .classIntro h1 {
+        font-size: 22px;
+    }
+
+    .social-icons a img {
+        width: 35px;
+        height: 35px;
+    }
+
+    
+}

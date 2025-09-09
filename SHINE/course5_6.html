@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHINE</title>
+    <link rel="stylesheet" href="course.css">
+</head>
+   
+    <body>
+        <header>
+            <a href="homePage.html"><img src="logo.png" alt="logo"></a>
+
+
+            <ul class="nav-list" id="nav-list">
+                <li><a href="homePage.html">首頁</a></li>
+                <li><a href="homePage.html#course_intro">課程介紹</a></li>
+                <li><a href="homePage.html#reserve_section">課程預約</a></li>
+            </ul>
+        </header>
+
+        <aside class="sidebar">
+            <h3>課程列表</h3>
+            <ul>
+                <li><a href="course5_1.html">玫瑰女神靈氣</a></li>
+                <li><a href="course5_2.html">鬱金香熱情靈氣</a></li>
+                <li><a href="course5_3.html">上古鳳凰靈氣一階</a></li>
+                <li><a href="course5_4.html">上古鳳凰靈氣二階</a></li>
+                <li><a href="course5_5.html">上古鳳凰靈氣三階</a></li>
+                <li><a href="course5_6.html">金錢靈氣Money Reiki</a></li>
+            </ul>
+        </aside>
+
+
+        <main>
+            
+            <div class="course_intro">
+                
+                <h1>金錢靈氣Money Reiki</h1>
+                
+                <img src="c5_6.jpg" alt="pic">
+
+                <div class="tab-content" id="entrepreneur">
+                    <h2>課程大綱</h2>
+                    <ul>
+                        <li>金錢靈氣分為三階段層次</li>
+                        <li>這門課不需要任何基礎，沒有學過任何靈氣或是身心靈療癒課程，都可以來學習金錢靈氣。</li>
+                        <li>注重清理阻礙金錢豐盛和自由流動的阻塞和負能量，為我們創造能吸引更多財富及機會的能量場。</li>
+                    </ul>
+
+                    <h2>課程費用</h2>
+                    <ul>
+                        <li>金錢靈氣一階：NT$3,600</li>
+                        <li>金錢靈氣二階：NT$3,600</li>
+                        <li>金錢靈氣三階：NT$4,800</li>
+                        <li>全部三階合報優惠 NT$9,100</li>
+                    </ul>
+
+                    <h2>課前請自行準備</h2>
+                    <ul>
+                        <li>2個自己喜歡的盒子，顏色材質不限，盒子上不要有任何商業標誌或文字，可以有好的寓意的圖案。</li>
+                        <li>每天會隨身攜帶的東西，例如：眼鏡、錢包、戒指、項鏈…等，但不要是水晶或電子產品。</li>
+                        <li>大約五張空白可放入你準備的盒子的紙。</li>
+                    </ul>
+
+                    <h2>課前須知</h2>
+                    <ul>
+                        <li>報名後請提供與護照相同的英文名字以利製作證書。</li>
+                        <li>課程會附中文上課手冊。</li>
+                        <li>三階完成點化後可自行開班授課。(每一階都有點化儀式)</li>
+                        <li>可持續為自己金錢靈氣能量補充及療癒，也可為他人財務祝福及療癒。</li>
+                        <li>三階課後會獲得證書及電子檔課本。</li>
+                    </ul>
+
+                </div>
+
+                <button class="reserve_btn" onclick="reserve();">我要預約 →</button>
+
+
+            </div>
+  
+        </main>
+
+        <footer>
+            <div class="social-icons">
+                <a href="https://line.me/R/ti/p/@865eqoeg" target="_blank">
+                    <img src="line.png" alt="Line">
+                </a>
+                <a href="https://www.instagram.com/hanyingyu0801/#" target="_blank">
+                  <img src="ig.png" alt="Instagram">
+                </a>
+                <a href="https://www.facebook.com/HanyingCrystery" target="_blank">
+                  <img src="fb.png" alt="Facebook">
+                </a>
+                <a href="https://maps.app.goo.gl/i6UofuwRZ7inwr8A6" target="_blank">
+                    <img src="map.png" alt="googleMap">
+                </a>
+            </div>
+
+            <div class="footer-text">
+              <p>&copy; SHINE New Life 台中 2024–<span id="year"></span> All Rights Reserved.</p>
+              <p><a href="https://maps.app.goo.gl/i6UofuwRZ7inwr8A6">地址：台中市北區美德街280號 |</a><a href="tel:0982241014"> 電話：0982-241-014</a></p>
+            </div>
+        </footer>
+
+        <script>
+            document.getElementById('year').textContent = new Date().getFullYear();
+        
+            function reserve(){
+                window.location.href = "https://line.me/R/ti/p/@865eqoeg";
+            }
+
+        </script>
+    </body>
+</html>

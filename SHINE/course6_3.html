@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHINE</title>
+    <link rel="stylesheet" href="course.css">
+</head>
+   
+    <body>
+        <header>
+            <a href="homePage.html"><img src="logo.png" alt="logo"></a>
+
+
+            <ul class="nav-list" id="nav-list">
+                <li><a href="homePage.html">首頁</a></li>
+                <li><a href="homePage.html#course_intro">課程介紹</a></li>
+                <li><a href="homePage.html#reserve_section">課程預約</a></li>
+            </ul>
+        </header>
+
+        <aside class="sidebar">
+            <h3>課程列表</h3>
+            <ul>
+                <li><a href="course6_1.html">靈擺與占卜</a></li>
+                <li><a href="course6_2.html">水晶療癒師一階</a></li>
+                <li><a href="course6_3.html">水晶療癒師二階</a></li>
+                <li><a href="course6_4.html">水晶療癒師三階</a></li>
+            </ul>
+        </aside>
+
+
+        <main>
+            
+            <div class="course_intro">
+                
+                <h1>水晶療癒師二階</h1>
+                
+                <img src="c6_2.jpg" alt="pic">
+
+                <div class="tab-content" id="entrepreneur">
+                    <h2>課程內容</h2>
+                    <ul>
+                        <li>認識水晶陣法與神聖圖形</li>
+                        <li>如何排列金錢豐盛、人緣、桃花、健康...等水晶陣法</li>
+                        <li>運用水晶陣顯化心願</li>
+                        <li>水晶激光柱的應用</li>
+                        <li>靈擺占卜</li>
+                        <li>水晶占卜</li>
+                    </ul>
+
+                    <h2>課程適合對象</h2>
+                    <ul>
+                        <li>需完成水晶療癒師一階課程、喜愛水晶、想成為水晶療癒師的人。</li>
+                    </ul>
+
+                    <h2>課程費用</h2>
+                    <ul>
+                        <p>NT$13,800</p>
+                    </ul>
+                </div>
+
+                <button class="reserve_btn" onclick="reserve();">我要預約 →</button>
+
+
+            </div>
+  
+        </main>
+
+        <footer>
+            <div class="social-icons">
+                <a href="https://line.me/R/ti/p/@865eqoeg" target="_blank">
+                    <img src="line.png" alt="Line">
+                </a>
+                <a href="https://www.instagram.com/hanyingyu0801/#" target="_blank">
+                  <img src="ig.png" alt="Instagram">
+                </a>
+                <a href="https://www.facebook.com/HanyingCrystery" target="_blank">
+                  <img src="fb.png" alt="Facebook">
+                </a>
+                <a href="https://maps.app.goo.gl/i6UofuwRZ7inwr8A6" target="_blank">
+                    <img src="map.png" alt="googleMap">
+                </a>
+            </div>
+
+            <div class="footer-text">
+              <p>&copy; SHINE New Life 台中 2024–<span id="year"></span> All Rights Reserved.</p>
+              <p><a href="https://maps.app.goo.gl/i6UofuwRZ7inwr8A6">地址：台中市北區美德街280號 |</a><a href="tel:0982241014"> 電話：0982-241-014</a></p>
+            </div>
+        </footer>
+
+        <script>
+            document.getElementById('year').textContent = new Date().getFullYear();
+        
+            function reserve(){
+                window.location.href = "https://line.me/R/ti/p/@865eqoeg";
+            }
+
+        </script>
+    </body>
+</html>

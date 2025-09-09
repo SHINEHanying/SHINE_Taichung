@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHINE</title>
+    <link rel="stylesheet" href="course.css">
+</head>
+   
+    <body>
+        <header>
+            <a href="homePage.html"><img src="logo.png" alt="logo"></a>
+
+
+            <ul class="nav-list" id="nav-list">
+                <li><a href="homePage.html">首頁</a></li>
+                <li><a href="homePage.html#course_intro">課程介紹</a></li>
+                <li><a href="homePage.html#reserve_section">課程預約</a></li>
+            </ul>
+        </header>
+
+        <aside class="sidebar">
+            <h3>課程列表</h3>
+            <ul>
+                <li><a href="course5_1.html">玫瑰女神靈氣</a></li>
+                <li><a href="course5_2.html">鬱金香熱情靈氣</a></li>
+                <li><a href="course5_3.html">上古鳳凰靈氣一階</a></li>
+                <li><a href="course5_4.html">上古鳳凰靈氣二階</a></li>
+                <li><a href="course5_5.html">上古鳳凰靈氣三階</a></li>
+                <li><a href="course5_6.html">金錢靈氣Money Reiki</a></li>
+            </ul>
+        </aside>
+
+
+        <main>
+            
+            <div class="course_intro">
+                
+                <h1>上古鳳凰靈氣一階</h1>
+                
+                <img src="c5_3.jpg" alt="pic">
+
+                <div class="tab-content" id="entrepreneur">
+                    <h2>課程特色</h2>
+                    <p>
+                        風鳳凰的靈氣能量可以促使靈性覺醒和精神成長，
+                        釋放身心靈讓人們擺脫精神上的束腹和限制，
+                        以及擁抱更多的自由和創造力。<br>
+                        且具有平衡調和的特點，
+                        祂能夠平衡調和不同元素的能量場，
+                        幫助人們恢復身心離的內在平衡
+                    </p>
+
+                    <h2>課程適合對象</h2>
+                    <ul>
+                        <li>對靈性和心靈成長有興趣、
+                            想提高自身靈性和能量素質者、
+                            具備基本靈氣療法技巧和經驗者。
+                        </li>
+                    </ul>
+
+                    <h2>課程時間</h2>
+                    <ul>
+                        <li>為期2天的時間安排。</li>
+                    </ul>
+
+                    <h2>課程費用</h2>
+                    <ul>
+                        <p>NT$12,880</p>
+                    </ul>
+                </div>
+
+                <button class="reserve_btn" onclick="reserve();">我要預約 →</button>
+
+
+            </div>
+  
+        </main>
+
+        <footer>
+            <div class="social-icons">
+                <a href="https://line.me/R/ti/p/@865eqoeg" target="_blank">
+                    <img src="line.png" alt="Line">
+                </a>
+                <a href="https://www.instagram.com/hanyingyu0801/#" target="_blank">
+                  <img src="ig.png" alt="Instagram">
+                </a>
+                <a href="https://www.facebook.com/HanyingCrystery" target="_blank">
+                  <img src="fb.png" alt="Facebook">
+                </a>
+                <a href="https://maps.app.goo.gl/i6UofuwRZ7inwr8A6" target="_blank">
+                    <img src="map.png" alt="googleMap">
+                </a>
+            </div>
+
+            <div class="footer-text">
+              <p>&copy; SHINE New Life 台中 2024–<span id="year"></span> All Rights Reserved.</p>
+              <p><a href="https://maps.app.goo.gl/i6UofuwRZ7inwr8A6">地址：台中市北區美德街280號 |</a><a href="tel:0982241014"> 電話：0982-241-014</a></p>
+            </div>
+        </footer>
+
+        <script>
+            document.getElementById('year').textContent = new Date().getFullYear();
+        
+            function reserve(){
+                window.location.href = "https://line.me/R/ti/p/@865eqoeg";
+            }
+
+        </script>
+    </body>
+</html>
