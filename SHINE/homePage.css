@@ -80,6 +80,11 @@ body {
     color: #444;
 }
 
+/* .brand {
+    background: url('logo1.png') no-repeat  center;
+    background-size: 300px auto;
+} */
+
 /* About */
 .about {
     display: flex;
@@ -105,6 +110,11 @@ body {
     text-align: center;
     line-height: 2em;
     font-size: 18px;
+}
+
+.aboutus a{
+    text-decoration: none;
+    color: #666
 }
 
 .aboutus h1, .reserve_box h1 {
@@ -223,7 +233,7 @@ body {
 }
 
 .course-info p {
-    font-size: 16px;
+    font-size: 15px;
     color: #666;
     margin: 5px 0;
 }
@@ -336,11 +346,16 @@ footer a:hover {
         width: auto;
     }
 
-    .aboutus p, .reserve_box p, .brand_box p {
+    .aboutus p, .reserve_box p{
         margin-bottom: 15px;
         font-size: 16px;
     }
 
+    .brand_box p{
+        margin: 0 20px 0 20px;
+        font-size: 16px;
+    }
+    
     .aboutus h1, .reserve_box h1, .brand_box h1 {
         font-size: 22px;
         margin-top: 10px;

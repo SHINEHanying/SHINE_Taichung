@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHINE-台中</title>
+    <link rel="stylesheet" href="course.css">
+</head>
+   
+    <body>
+        <header>
+            <a href="homePage.html"><img src="logo.png" alt="logo"></a>
+
+
+            <ul class="nav-list" id="nav-list">
+                <li><a href="homePage.html">首頁</a></li>
+                <li><a href="homePage.html#course_intro">課程介紹</a></li>
+                <li><a href="homePage.html#reserve_section">課程預約</a></li>
+            </ul>
+        </header>
+
+        <aside class="sidebar">
+            <h3>課程列表</h3>
+            <ul>
+                <li><a href="course2_1.html">水晶手鍊進階班</a></li>
+                <li><a href="course2_2.html">生命靈數水晶手鍊</a></li>
+            </ul>
+        </aside>
+
+
+        <main>
+            
+            <div class="course_intro">
+                
+                <h1>水晶手鍊進階班</h1>
+                
+                <img src="c2_1.jpg" alt="pic">
+
+                <div class="tab-content" id="entrepreneur">
+                    <h2>課程內容</h2>
+                    
+                    <p><strong>蠟線編織</strong></p>
+                    <ul>
+                        
+                        <li>認識工具及線材介紹</li>
+                        <li>學習平結、蛇結、金剛結</li>
+                        <li>學習伸縮、扣環結(收尾)</li>
+                        <li>如何添加水晶進行編織</li>
+                    </ul>
+
+                    <p><strong>金屬線/9字纏繞</strong></p>
+                    <ul>
+                        
+                        <li>認識工具及銅線材介紹</li>
+                        <li>如何用9字針纏繞、連結水晶</li>
+                        <li>學習連結扣環、定位珠(收尾)</li>
+                        <li>如何添加水晶進行設計</li>
+                    </ul>
+
+                    <h2>課程適合對象</h2>
+                    <ul>
+                        <li>對手作、水晶療癒有興趣者</li>
+                    </ul>
+
+                    <h2>實作成品</h2>
+                    <ul>
+                        <li>可帶回編織手鍊1條、金屬手鍊或項鍊1條</li>
+                    </ul>
+
+                    <h2>課程費用</h2>
+                    <ul>
+                        <p>NT$5,880(含現場使用材料費)</p>
+                    </ul>
+                </div>
+
+                <button class="reserve_btn" onclick="reserve();">我要預約 →</button>
+
+
+            </div>
+  
+        </main>
+
+        <footer>
+            <div class="social-icons">
+                <a href="https://line.me/R/ti/p/@865eqoeg" target="_blank">
+                    <img src="line.png" alt="Line">
+                </a>
+                <a href="https://www.instagram.com/hanyingyu0801/#" target="_blank">
+                  <img src="ig.png" alt="Instagram">
+                </a>
+                <a href="https://www.facebook.com/HanyingCrystery" target="_blank">
+                  <img src="fb.png" alt="Facebook">
+                </a>
+                <a href="https://maps.app.goo.gl/i6UofuwRZ7inwr8A6" target="_blank">
+                    <img src="map.png" alt="googleMap">
+                </a>
+            </div>
+
+            <div class="footer-text">
+              <p>&copy; SHINE New Life 台中 2024–<span id="year"></span> All Rights Reserved.</p>
+              <p><a href="https://maps.app.goo.gl/i6UofuwRZ7inwr8A6">地址：台中市北區美德街280號 |</a><a href="tel:0982241014"> 電話：0982-241-014</a></p>
+            </div>
+        </footer>
+
+        <script>
+            document.getElementById('year').textContent = new Date().getFullYear();
+        
+            function reserve(){
+                window.location.href = "https://line.me/R/ti/p/@865eqoeg";
+            }
+
+        </script>
+    </body>
+</html>
